@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="EPiServer.Commerce" Version="14.28.0" />
+    <PackageReference Include="Optimizely.Cms.OpalChat" Version="1.1.0" />
+    <PackageReference Include="Optimizely.Opal.Tools" Version="0.4.0" />
+  </ItemGroup>
+
+</Project>
